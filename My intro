@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shikder Mashrup Zaman</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(-45deg,#0f172a,#1e293b,#0ea5e9,#7c3aed);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    color:white;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.profile{
+    width:160px;
+    height:160px;
+    margin:auto;
+    border-radius:50%;
+    background:rgba(255,255,255,0.15);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    border:4px solid white;
+    box-shadow:0 0 30px rgba(255,255,255,.4);
+}
+
+h1{
+    margin-top:25px;
+    font-size:3rem;
+}
+
+.typing{
+    color:#7dd3fc;
+    font-size:1.3rem;
+    margin-top:10px;
+}
+
+.card{
+    margin-top:25px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin-bottom:10px;
+    color:#7dd3fc;
+}
+
+.socials{
+    text-align:center;
+    margin-top:30px;
+}
+
+.socials a{
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border:1px solid white;
+    border-radius:30px;
+    margin:5px;
+    display:inline-block;
+    transition:.3s;
+}
+
+.socials a:hover{
+    background:white;
+    color:black;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<div class="profile">👨‍🎓</div>
+
+<h1>Shikder Mashrup Zaman</h1>
+
+<div class="typing" id="typing"></div>
+
+</div>
+
+<div class="card">
+<h2>🇧🇩 About Me</h2>
+<p>
+HEY!!! My name is Shikder Mashrup Zaman.
+I am from Bangladesh and currently studying in Class 12 (HSC-26).
+I am passionate about Science, Mathematics, Technology and continuous learning.
+</p>
+</div>
+
+<div class="card">
+<h2>🎯 My Goals</h2>
+<p>
+• Achieve excellent results in HSC 2026<br>
+• Improve my knowledge in Science and Technology<br>
+• Build strong problem-solving skills<br>
+• Keep learning and growing every day
+</p>
+</div>
+
+<div class="socials">
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">GitHub</a>
+</div>
+
+<footer>
+Made with ❤️ by Shikder Mashrup Zaman
+</footer>
+
+</div>
+
+<script>
+const text = "Student | HSC-26 Candidate | Future Achiever";
+let i = 0;
+
+function typeWriter(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter,70);
+    }
+}
+typeWriter();
+</script>
+
+</body>
+</html>
